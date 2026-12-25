@@ -1,0 +1,451 @@
+body {
+	font-family:verdana;
+	background-color: #696253;
+	background-image:url('images/bgr.gif');
+}
+
+.wrapper {
+  width: 1022px;
+  margin: 10px auto;
+}
+
+.question {
+	font-weight: bold;
+	color: #c7652a;
+}
+
+.logo {
+	margin-right: 10px;
+}
+
+.border {
+	border: 1px solid #403830;
+}
+
+.round {
+	text-transform: uppercase;
+	clear: left;
+	padding-top: 1px;
+	padding-left: 11px;
+	width: 115px;
+	height: 50px;
+	font-family: sans-serif;
+	font-size: 11px;
+	color: #282420;
+	line-height:23px;
+}
+
+.stuff {
+  font-family: sans-serif;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: #202020;
+}
+
+.teamblockstart {
+	width: 210px;
+	padding: 1px 0px 0px 1px;
+	float: left;
+	clear: left;
+	background-color: #404040;
+}
+
+.teamblock {
+	width: 210px;
+	padding: 1px 0px 0px 1px;
+	float: left;
+	background-color: #404040;
+}
+
+.teamblockend {
+	width: 210px;
+	padding: 1px 1px 0px 1px;
+	float: left;
+	background-color: #404040;
+}
+
+.poolblock {
+	width: 175px;
+	padding: 1px 0px 1px 1px;
+	float: left;
+	background-color: #404040;
+	overflow:hidden;
+}
+
+.poolblockend {
+	width: 174px;
+	padding: 1px 1px 1px 1px;
+	float: left;
+	background-color: #404040;
+	overflow:hidden;
+}
+
+.poolblock2 {
+	width: 120px;
+	padding: 1px 0px 1px 1px;
+	float: left;
+	background-color: #404040;
+	overflow:hidden;
+}
+
+.poolblockend2 {
+	width: 117px;
+	padding: 1px 1px 1px 1px;
+	float: left;
+	background-color: #404040;
+	overflow:hidden;
+}
+
+.teamplayers {
+	width: 210px;
+	height: 137px;
+	padding-left: 0px;
+	padding-right: 0px;
+	background-image: url('images/block-team-bgr.png');
+	overflow: hidden;
+}
+
+.poolplayers {
+	width: 135px;
+	height: 275px;
+	padding-left: 0px;
+	padding-right: 0px;
+	background-image: url('images/block-pool-bgr.png');
+	overflow: hidden;
+}
+
+.poolplayersend {
+	width: 117px;
+	height: 275px;
+	padding-left: 0px;
+	padding-right: 0px;
+	background-image: url('images/block-pool-bgr.png');
+	overflow: hidden;
+}
+
+.poolseeders {
+	width: 175px;
+	height: 551px;
+	padding-left: 0px;
+	padding-right: 0px;
+	background-image: url('images/block-pool-seed-bgr.png');
+	overflow: hidden;
+}
+
+.poolseedersend {
+	width: 174px;
+	height: 551px;
+	padding-left: 0px;
+	padding-right: 0px;
+	background-image: url('images/block-pool-seed-bgr.png');
+	overflow: hidden;
+}
+
+.team {
+	width: 210px;
+}
+
+ul {
+  list-style-type: none;
+  width: 108px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+ul .li1 {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #202020;
+}
+
+ul .li2 {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate-2.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #1c1c1c;
+}
+
+ul .li1r {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #a03000;
+}
+
+ul .li2r {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate-2.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #a03000;
+}
+
+ul .li1f {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #807870;
+ }
+
+
+ul .li2f {
+	padding-top: 4px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+	padding-right: 5px;
+
+  cursor: default;
+  height: 15px;
+  background: url('images/playerplate-2.png');
+  margin-bottom: 1px;
+
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-size: 11px;
+  color: #807870;
+}
+
+li.red {
+	background: url('images/playerplate-red.png');
+}
+
+span.nation {
+  width: 20px;
+}
+
+span.name {
+  padding: 0 0 0 3px;
+}
+
+span.namered {
+	color:#a02010;
+  padding: 0 0 0 3px;
+}
+
+span.clan {
+  float: right;
+  color: #876;
+}
+
+span.clanf {
+  float: right;
+  color: #a0a0a0;
+}
+
+.designInnerBorder {
+	float: left;
+	background-image: url('images/border.gif');
+	padding: 10px;
+	margin-right: 10px;
+	margin-bottom: 10px;
+	position: relative;
+	width: 500px;
+}
+
+.designOuterBorder {
+	border-style: solid;
+	border-width: 1px;
+	border-color: #433e34;
+	background-image: url('images/inner-bgr.gif');
+	position: relative;
+	width: 740px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top:2px;
+	padding: 10px;
+}
+
+.designMenuBorder {
+	float: right;
+	background-image: url('images/border.gif');
+	padding: 10px;
+	margin-bottom: 10px;
+	position: relative;
+}
+
+.menu {
+	background-color: #FFFFFF;
+	border-color: #322f2c;
+	border-style: solid;
+	border-width: 1px;
+	margin: 0px 0px 10px 0px;
+	position: relative;
+	width: 100%;
+}
+
+.inlineborder {
+	border-color: #000000 #cccccc #ffffff #cccccc;
+	border-style: solid none solid none;
+	border-width: 1px;
+	height: 100%;
+	position: relative;
+	width: 100%;
+}
+
+.header {
+	background-image: url('images/header.gif');
+	border-color: #403e3b;
+	border-style: none none solid none;
+	border-width: 1px;
+	color: #f0e690;
+	font-weight: bold;
+	font-size: 10px;
+	letter-spacing: 1px;
+	padding: 0px;
+	position: relative;
+	width: 100%;
+}
+
+#footer {
+	background-image: url('images/border.gif');
+	clear: both;
+	color: #302c28;
+	font-size: 10px;
+	font-weight: bold;
+	padding: 5px;
+	position: relative;
+	text-align: center;
+	width: 732px;
+}
+
+#footer a {
+	color: #757065;
+}
+
+.spacer {
+	padding: 4px;
+}
+
+.menucontent {
+	font-size: 11px;
+	line-height: 130%;
+	padding: 6px;
+
+}
+
+.maincontent {
+	font-family:arial;
+	background-color: #FFFFFF;
+	color: #000000;
+	font-size: 12px;
+	line-height: 130%;
+	padding: 6px;
+}
+
+.txt_error {
+	font-family: arial;
+	font-size: 12px;
+	color: #c02000;
+	line-height: 12px;
+	cursor: default;
+}
+
+.txt_common {
+	font-family: arial;
+	font-size: 12px;
+	color: #207010;
+	line-height: 13px;
+	cursor: default;
+}
+
+.txt_field_name {
+	font-family: arial;
+	font-size: 11px;
+	color: #505050;
+	line-height: 12px;
+	cursor: default;
+	padding-top: 5px;
+	padding-bottom: 1px;
+}
+
+.txt_field_name {
+	font-family: arial;
+	font-size: 11px;
+	color: #505050;
+	line-height: 12px;
+	cursor: default;
+	padding-top: 5px;
+	padding-bottom: 1px;
+}
+
+.txt_field_name_top {
+	font-family: arial;
+	font-size: 11px;
+	color: #505050;
+	line-height: 12px;
+	cursor: default;
+	padding-bottom: 1px;
+}
+
+.txt_topic {
+	font-family: arial;
+	font-size:20px;
+	color: #303030;
+}
+
+.txt_small_topic {
+	font-family: arial;
+	font-size:13px;
+	font-weight:bold;
+	color: #303030;
+}
+
+.line												{ height: 1px; background-image: url('images/dot.gif'); clear:both; margin:10px 0 10px 0; }
+.btn_tool										{ font-family: arial; font-size: 11px; color: #e0e0e0; width: 80px; height: 20px; background-image: url('images/btn-tool.gif'); border: 0px none; cursor: pointer; padding-bottom: 1px; }
+.fld_content								{ font-family: arial; font-size: 12px; color: #101010; width: 100%; height: 16px; border: 0px none; cursor: text; }
+.fld_content_dis						{ font-family: arial; font-size: 12px; color: #707070; width: 100%; height: 16px; border: 0px none; cursor: text; }
+.discrete										{ font-family: arial; font-size: 12px; color: #101010; width: 100%; height: 20px; border: 0px none; }
+.editor											{ font-family: arial; font-size: 12px; color: #101010; width: 100%; border: 0px none; background-color:#ffffff; resize:vertical; }
+
+.buttonbar									{ display:table; clear:both; }
+.button											{ display:table-cell; width:85px; }

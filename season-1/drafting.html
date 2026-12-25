@@ -1,0 +1,733 @@
+<html>
+	<head>
+<meta charset="utf-8">
+	  <title>Salvation - Season 1 - Drafting</title>
+
+	  <link rel="stylesheet" href="playerdraft2.css"/>
+	  
+	  
+	  
+		<style>
+			body  			{ font-family:verdana; font-size:12px; }
+			a						{ color:#ffffff; }
+			.fader			{ position:absolute; width:211px; height:178px; background-color:#000000; z-index:999; opacity:0.35; }
+			.lfader			{ position:absolute; width:211px; height:63px; background-color:#000000; z-index:999; opacity:0.35; }
+			.fader2			{ position:absolute; width:176px; height:322px; background-color:#000000; z-index:999; opacity:0.35; }
+			.fader2end	{ position:absolute; width:175px; height:322px; background-color:#000000; z-index:999; opacity:0.35; }
+			.pfader			{ position:absolute; width:211px; height:23px; background-color:#000000; z-index:999; opacity:0.35; }
+		</style>
+	</head>
+
+	<body style="margin:10px 10px 10px 10px;">
+
+		<div class="wrapper">
+			<div class="logo" style="float:left;">
+				<div class="border" style="width:130px; height:252px; clear:both; background-image:url('images/block-round-bgr.png');">
+					<div class="stuff" style="float:left; width:85px; height:22px;color:#403633;"><div style="padding-top:4px; padding-left:10px;"><b><span id="lblStatus">HISTORY</span></b></div></div>
+
+					<div style="float:left; width:22px; height:22px; cursor:pointer;"></div>
+					<div style="float:left; width:1px; height:22px;"></div>
+					<div style="float:left; width:22px; height:22px; cursor:pointer;"></div>
+					<div id="roundlist" class="round"></div>
+				</div>
+				<div style="margin-top:3px;"><a href="./"><img src="images/logo-draft2.png" border="0" alt="" title=""/></a></div>
+			</div>
+
+			<div style="float:left;">
+
+				
+
+				
+				<div class="teamblockstart">
+					<div id="fader1" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/5.html"><img src="images/teams/team-dim.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader10" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">dimman</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader11" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">moltas</span>
+			<span class="clan">c88</span>
+			</li>
+
+			<div id="pfader30" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">mm</span>
+			<span class="clan">cute</span>
+			</li>
+
+			<div id="pfader37" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">lethalwiz</span>
+			<span class="clan">=SD=</span>
+			</li>
+
+			<div id="pfader46" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">dahmer</span>
+			<span class="clan">=SD=</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader2" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/6.html"><img src="images/teams/team-enk.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader9" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">en_karl</span>
+			<span class="clan">AMFW</span>
+			</li>
+
+			<div id="pfader12" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">ganon</span>
+			<span class="clan">]pm[</span>
+			</li>
+
+			<div id="pfader29" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">krab</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader38" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/dk.gif"/></span>
+			<span class="name">niw</span>
+			<span class="clan">c88</span>
+			</li>
+
+			<div id="pfader45" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">knave</span>
+			<span class="clan"></span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader3" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/7.html"><img src="images/teams/team-dar.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader8" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">darkki</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader13" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">fix</span>
+			<span class="clan">ablz</span>
+			</li>
+
+			<div id="pfader22" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/ru.gif"/></span>
+			<span class="name">gor</span>
+			<span class="clan">]pm[</span>
+			</li>
+
+			<div id="pfader39" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">katsku</span>
+			<span class="clan">SSC</span>
+			</li>
+
+			<div id="pfader48" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">trash</span>
+			<span class="clan">=SD=</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader4" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/1.html"><img src="images/teams/team-car.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader7" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">carapace</span>
+			<span class="clan">-SD-</span>
+			</li>
+
+			<div id="pfader14" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">razor</span>
+			<span class="clan">-SD-</span>
+			</li>
+
+			<div id="pfader21" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">lakso</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader40" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">ok98</span>
+			<span class="clan">=SD=</span>
+			</li>
+
+			<div id="pfader47" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">rst</span>
+			<span class="clan">cute</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblockend">
+					<div id="fader5" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/8.html"><img src="images/teams/team-bps.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader6" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">bps</span>
+			<span class="clan">-SD-</span>
+			</li>
+
+			<div id="pfader15" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/ru.gif"/></span>
+			<span class="name">xn</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader24" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">the-interceptor</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader31" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">locktar</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader50" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">rio</span>
+			<span class="clan">csn</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblockstart">
+					<div id="fader6" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/4.html"><img src="images/teams/team-zer.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader5" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/hu.gif"/></span>
+			<span class="name">zero</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader16" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">striker</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader23" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/pl.gif"/></span>
+			<span class="name">pooll</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader32" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">pai</span>
+			<span class="clan">SSC</span>
+			</li>
+
+			<div id="pfader49" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/us.gif"/></span>
+			<span class="name">vegeta</span>
+			<span class="clan">-6-</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader7" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/3.html"><img src="images/teams/team-par.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader4" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/dk.gif"/></span>
+			<span class="name">paradoks</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader17" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">kingpin</span>
+			<span class="clan">c88</span>
+			</li>
+
+			<div id="pfader26" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/pl.gif"/></span>
+			<span class="name">kloze</span>
+			<span class="clan">M</span>
+			</li>
+
+			<div id="pfader33" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">votary</span>
+			<span class="clan">csn</span>
+			</li>
+
+			<div id="pfader42" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">rkd</span>
+			<span class="clan"></span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader8" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/9.html"><img src="images/teams/team-nit.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader3" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">nitram</span>
+			<span class="clan">]pm[</span>
+			</li>
+
+			<div id="pfader18" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">phrenic</span>
+			<span class="clan">-SD-</span>
+			</li>
+
+			<div id="pfader25" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">molecule</span>
+			<span class="clan">-SD-</span>
+			</li>
+
+			<div id="pfader34" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">TheEvilDog</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader41" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">xero</span>
+			<span class="clan">=SD=</span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblock">
+					<div id="fader9" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/10.html"><img src="images/teams/team-mur.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader2" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/nl.gif"/></span>
+			<span class="name">murdoc</span>
+			<span class="clan">]SR[</span>
+			</li>
+
+			<div id="pfader19" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">creature</span>
+			<span class="clan">c88</span>
+			</li>
+
+			<div id="pfader28" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/ca.gif"/></span>
+			<span class="name">squeeze</span>
+			<span class="clan">]pm[</span>
+			</li>
+
+			<div id="pfader35" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/se.gif"/></span>
+			<span class="name">od</span>
+			<span class="clan">csn</span>
+			</li>
+
+			<div id="pfader44" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/pl.gif"/></span>
+			<span class="name">blapshemer</span>
+			<span class="clan"></span>
+			</li>
+</ul>
+				</div>
+
+				<div class="teamblockend">
+					<div id="fader10" class="lfader" style="display:none;" ondblclick="Unlock(this);"></div>
+					<a href="teams/2.html"><img src="images/teams/team-mil.png" border="0"/></a>
+					<ul class="teamplayers">
+
+			<div id="pfader1" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">milton</span>
+			<span class="clan">]pm[</span>
+			</li>
+
+			<div id="pfader20" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">diki</span>
+			<span class="clan"></span>
+			</li>
+
+			<div id="pfader27" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/nl.gif"/></span>
+			<span class="name">skillah</span>
+			<span class="clan">c88</span>
+			</li>
+
+			<div id="pfader36" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/fi.gif"/></span>
+			<span class="name">moje</span>
+			<span class="clan">SSC</span>
+			</li>
+
+			<div id="pfader43" class="pfader" style="display:none;"></div>
+			<li>
+			<span class="nation"><img src="images/flags/nl.gif"/></span>
+			<span class="name">purity</span>
+			<span class="clan">]SR[</span>
+			</li>
+</ul>
+				</div>
+
+				
+
+				<div class="poolblock" style="clear:left;">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2"></div>
+					<ul class="poolplayers">
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">Adde</span>
+						<span class="clan">cute</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">andeh</span>
+						<span class="clan">=sd=</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ru.gif"/></span>
+						<span class="name">anupko</span>
+						<span class="clan">d&n</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ru.gif"/></span>
+						<span class="name">B1aze</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ch.gif"/></span>
+						<span class="name">burps</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/gb.gif"/></span>
+						<span class="name">Chad</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/de.gif"/></span>
+						<span class="name">cyr</span>
+						<span class="clan">sTa</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/at.gif"/></span>
+						<span class="name">Defcon 5</span>
+						<span class="clan">mofo</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">demliz</span>
+						<span class="clan">AMFW</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/au.gif"/></span>
+						<span class="name">driz</span>
+						<span class="clan">-sB-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">eggarf</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">ekz</span>
+						<span class="clan">cute</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ru.gif"/></span>
+						<span class="name">Empwnz</span>
+						<span class="clan">VM</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">flintheart</span>
+						<span class="clan">cute</span>
+						</li>
+					</ul>
+				</div>
+
+				<div class="poolblock">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2"></div>
+					<ul class="poolplayers">
+						<li>
+						<span class="nation"><img src="images/flags/pl.gif"/></span>
+						<span class="name">goniec</span>
+						<span class="clan">[DC]</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/dk.gif"/></span>
+						<span class="name">goqsane</span>
+						<span class="clan">=FA=</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/gb.gif"/></span>
+						<span class="name">HangTime</span>
+						<span class="clan">TKS</span>
+						</li>
+
+						<li class="red" title="Absent during group games">
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="namered">heddan</span>
+						<span class="clan">cute</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">Hooraytio</span>
+						<span class="clan">csn</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/fi.gif"/></span>
+						<span class="name">juho</span>
+						<span class="clan">para</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/cz.gif"/></span>
+						<span class="name">itmik</span>
+						<span class="clan">	-sB-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/fi.gif"/></span>
+						<span class="name">luckyshot</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ru.gif"/></span>
+						<span class="name">mads</span>
+						<span class="clan">=FA=</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/gb.gif"/></span>
+						<span class="name">marvel</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">mello</span>
+						<span class="clan">-</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">Muff1n</span>
+						<span class="clan">.sB.</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/fi.gif"/></span>
+						<span class="name">netspider</span>
+						<span class="clan">para</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/fi.gif"/></span>
+						<span class="name">omny</span>
+						<span class="clan">ssc</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">panic</span>
+						<span class="clan">cute</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/us.gif"/></span>
+						<span class="name">peheyele</span>
+						<span class="clan">-</span>
+						</li>
+					</ul>
+				</div>
+
+				<div class="poolblock">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2"></div>
+					<ul class="poolplayers">
+						<li>
+						<span class="nation"><img src="images/flags/us.gif"/></span>
+						<span class="name">pinion</span>
+						<span class="clan">abuse</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/pl.gif"/></span>
+						<span class="name">pooll</span>
+						<span class="clan">[DC]</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/at.gif"/></span>
+						<span class="name">slash</span>
+						<span class="clan">mofo</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">swi</span>
+						<span class="clan">cute</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/pl.gif"/></span>
+						<span class="name">szturm</span>
+						<span class="clan">M</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/us.gif"/></span>
+						<span class="name">thrill</span>
+						<span class="clan">U4</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/ru.gif"/></span>
+						<span class="name">vermin</span>
+						<span class="clan">=FA=</span>
+						</li>
+
+						<li>
+						<span class="nation"><img src="images/flags/se.gif"/></span>
+						<span class="name">wille</span>
+						<span class="clan">cute</span>
+						</li>
+					</ul>
+				</div>
+
+				<div class="poolblock">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2"></div>
+					<ul class="poolplayers">
+					</ul>
+				</div>
+
+				<div class="poolblock">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2"></div>
+					<ul class="poolplayers">
+					</ul>
+				</div>
+
+				<div class="poolblockend">
+					<img src="images/teams/team-pool2.png" alt="" title=""/>
+					<div class="fader2end"></div>
+					<ul class="poolplayersend">
+					</ul>
+				</div>
+			</div>
+		</div>
+
+	</body>
+</html>
